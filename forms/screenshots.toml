@@ -1,0 +1,35 @@
+# The screenshot frontend: a FILL of the manager template of fs-forms (the pictures of the capture folder as a list, the chosen one beside it,
+# take one, delete one). The program holds no code: the words are the commands of the module `capture`, the pictures are the objects `Screenshot`
+# (they narrow `Picture`: the picture value is shown by the picture components), the caption of a picture is a text object of its own record.
+# Only OUR OWN windows are taken here (rule of the user, 09.12.2026): the program takes no picture of a foreign program, no picture leaves the
+# machine by itself, and a person starts every take (never an AI seat, never a run). The words below that are not served yet say so in the
+# frontend (CHECKLIST: `capture.take` and `capture.delete` come with the object `Screenshot`).
+schema = 4
+kind = "fill"
+uses = "manager@>=1.0, <2.0"   # first slice: ONE picture of one of our own windows, shown as a tile
+id = "screenshot-manager"
+extends = "net.freesynergy.Screenshot"
+
+[param]
+title = "screenshot-title"
+contract = "capture@>=0.0.1, <0.1.0"
+contract-take = "screenshots@>=0.0.1, <0.1.0"
+type = "Screenshot"
+list-block = "tile-grid"
+detail-block = "detail-page"
+empty-text = "screenshot-empty-why"
+help-topic = "screenshot-help"
+create-command = "capture.take"      # an Act: the flow `capture.take` (the word `screenshot.take` of the module screenshots is human-only, consent and redaction inside it)
+delete-command = "capture.delete"
+export-command = "capture.export"
+read-command = "capture.list"
+
+# Sample data for pictures and development (--sample-data), never real screenshots and never written out: the fixed entries of `capture.sample`.
+[sample]
+anchor = { month = "2026-11", zone = "Europe/Berlin" }
+
+[[sample.set]]
+source = 1
+form = "rows@^1.1.0"
+type = "Screenshot"
+fixed = "capture.sample"

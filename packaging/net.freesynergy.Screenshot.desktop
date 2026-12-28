@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Screenshots
+Comment=Screenshots of our own windows
+Comment[de]=Bildschirmfotos unserer eigenen Fenster
+Exec=fs-screenshot
+Icon=net.freesynergy.Screenshot
+Categories=Utility;Graphics;

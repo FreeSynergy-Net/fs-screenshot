@@ -1,0 +1,16 @@
+screenshot-title = Screenshots
+screenshot-summary = Take and look at pictures of the windows of our own programs
+screenshot-empty = No screenshots yet. Take one of an open window of our own programs.
+screenshot-take = Take a screenshot
+screenshot-take-hint = Takes a picture of one window of one of our own programs. You start it yourself; it is never done for you.
+screenshot-delete = Delete this screenshot
+screenshot-delete-question = Delete this screenshot? It cannot be brought back.
+screenshot-taken-at = Taken
+screenshot-program = Program
+screenshot-caption = Caption
+screenshot-not-served = This part is not available yet
+screenshot-never-sent = The picture stays on this machine. Nothing is sent unless you send it yourself.
+screenshot-empty-why = No screenshots yet: nothing has been taken. Press "Take a screenshot" and choose one window of one of our own programs.
+screenshot-export = Export this screenshot
+screenshot-help = Screenshots of our own windows
+screenshot-help-text = This program takes one picture of one window of one of our own programs and shows it as a tile. You start every take yourself. A program lying over the window is not in the picture. The picture stays on this machine until you send it yourself.

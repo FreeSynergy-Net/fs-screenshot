@@ -1,0 +1,20 @@
+format = "fs-program/1"
+
+[program]
+name = "screenshot"
+version = "0.0.1"
+title = "screenshot-title"
+icon = "camera"
+
+[[module]]
+name = "screenshots"
+requires = ">=0.0.1, <0.1.0"
+
+[[module]]
+name = "capture"
+requires = ">=0.0.9, <0.1.0"
+
+[[frontend]]
+name = "screenshots"
+description = "forms/screenshots.toml"
+start = true

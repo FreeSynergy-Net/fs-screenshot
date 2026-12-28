@@ -1,0 +1,16 @@
+screenshot-title = Bildschirmfotos
+screenshot-summary = Bilder von den Fenstern unserer eigenen Programme aufnehmen und ansehen
+screenshot-empty = Noch keine Bildschirmfotos. Nimm eines von einem offenen Fenster unserer eigenen Programme auf.
+screenshot-take = Bildschirmfoto aufnehmen
+screenshot-take-hint = Nimmt ein Bild von einem Fenster eines unserer eigenen Programme auf. Du startest es selbst; es wird nie für dich gemacht.
+screenshot-delete = Dieses Bildschirmfoto löschen
+screenshot-delete-question = Dieses Bildschirmfoto löschen? Es kann nicht zurückgeholt werden.
+screenshot-taken-at = Aufgenommen
+screenshot-program = Programm
+screenshot-caption = Beschriftung
+screenshot-not-served = Dieser Teil ist noch nicht verfügbar
+screenshot-never-sent = Das Bild bleibt auf diesem Gerät. Es wird nichts gesendet, außer du sendest es selbst.
+screenshot-empty-why = Noch keine Bildschirmfotos: es wurde nichts aufgenommen. Drücke „Bildschirmfoto aufnehmen“ und wähle ein Fenster eines unserer eigenen Programme.
+screenshot-export = Dieses Bildschirmfoto exportieren
+screenshot-help = Bildschirmfotos unserer eigenen Fenster
+screenshot-help-text = Dieses Programm nimmt ein Bild von einem Fenster eines unserer eigenen Programme auf und zeigt es als Kachel. Du startest jede Aufnahme selbst. Ein Programm, das über dem Fenster liegt, ist nicht im Bild. Das Bild bleibt auf diesem Gerät, bis du es selbst sendest.

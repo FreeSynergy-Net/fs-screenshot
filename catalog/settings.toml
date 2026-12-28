@@ -1,0 +1,3 @@
+# The program declares no settings of its own: the capture folder, the ways of taking a picture and the consent are settings of the module
+# `capture` (shown in the settings program under the module). Nothing is kept twice.
+settings = []
